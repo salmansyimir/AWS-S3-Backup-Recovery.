@@ -86,8 +86,7 @@ Screenshots of the following configurations and tests:
 1. S3 Bucket Configuration
 2. Versioning Enabled
 3. Multiple Object Versions
-4. File Recovery Demonstration
-5. Lifecycle Rule Configuration
+4. Lifecycle Rule Configuration
 
 ## 🚀 Conclusion
 Successfully explored Amazon S3 data protection using Versioning and Lifecycle Management.
